@@ -1,0 +1,695 @@
+﻿[
+    {
+        "id":  "tab_vehicle_tracker",
+        "type":  "tab",
+        "label":  "Vehicle Tracker MH01",
+        "disabled":  false,
+        "info":  "IoT Vehicle Tracking \u0026 Theft Prevention System - Clean 1-Tab, 1-Group Dashboard"
+    },
+    {
+        "id":  "broker_hivemq",
+        "type":  "mqtt-broker",
+        "name":  "HiveMQ Public Broker",
+        "broker":  "broker.hivemq.com",
+        "port":  "1883",
+        "clientid":  "",
+        "autoConnect":  true,
+        "usetls":  false,
+        "protocolVersion":  "4",
+        "keepalive":  "60",
+        "cleansession":  true,
+        "birthTopic":  "",
+        "birthQos":  "0",
+        "birthPayload":  "",
+        "closeTopic":  "",
+        "closeQos":  "0",
+        "closePayload":  "",
+        "willTopic":  "",
+        "willQos":  "0",
+        "willPayload":  ""
+    },
+    {
+        "id":  "telegram_bot_config",
+        "type":  "telegram bot",
+        "botname":  "VehicleTrackerMH01Bot",
+        "usernames":  "",
+        "chatids":  "YOUR_CHAT_ID",
+        "baseapiurl":  "",
+        "updatemode":  "polling",
+        "pollinterval":  "300",
+        "usesocks":  false,
+        "sockshost":  "",
+        "socksprotocol":  "socks5",
+        "socksport":  "6667",
+        "socksusername":  "",
+        "sockspassword":  "",
+        "bothost":  "",
+        "botpath":  "",
+        "localbotport":  "8443",
+        "publicbotport":  "8443",
+        "privatekey":  "",
+        "certificate":  "",
+        "useselfsignedcertificate":  false,
+        "sslterminated":  false,
+        "verboselogging":  false,
+        "token":  "YOUR_TELEGRAM_BOT_TOKEN"
+    },
+    {
+        "id":  "ui_base_clean",
+        "type":  "ui_base",
+        "theme":  {
+                      "name":  "theme-dark",
+                      "lightTheme":  {
+                                         "default":  "#0094CE",
+                                         "baseColor":  "#0094CE",
+                                         "baseFont":  "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                                         "edited":  false
+                                     },
+                      "darkTheme":  {
+                                        "default":  "#097479",
+                                        "baseColor":  "#097479",
+                                        "baseFont":  "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                                        "edited":  false
+                                    },
+                      "customTheme":  {
+                                          "name":  "Untitled Theme 1",
+                                          "default":  "#4B7930",
+                                          "baseColor":  "#4B7930",
+                                          "baseFont":  "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                                      },
+                      "themeState":  {
+                                         "base-color":  {
+                                                            "default":  "#097479",
+                                                            "value":  "#097479",
+                                                            "edited":  false
+                                                        },
+                                         "page-titlebar-backgroundColor":  {
+                                                                               "default":  "#097479",
+                                                                               "value":  "#097479",
+                                                                               "edited":  false
+                                                                           },
+                                         "page-backgroundColor":  {
+                                                                      "default":  "#111111",
+                                                                      "value":  "#111111",
+                                                                      "edited":  false
+                                                                  },
+                                         "page-sidebar-backgroundColor":  {
+                                                                              "default":  "#333333",
+                                                                              "value":  "#333333",
+                                                                              "edited":  false
+                                                                          },
+                                         "group-textColor":  {
+                                                                 "default":  "#0eb8c0",
+                                                                 "value":  "#0eb8c0",
+                                                                 "edited":  false
+                                                             },
+                                         "group-borderColor":  {
+                                                                   "default":  "#555555",
+                                                                   "value":  "#555555",
+                                                                   "edited":  false
+                                                               },
+                                         "group-backgroundColor":  {
+                                                                       "default":  "#333333",
+                                                                       "value":  "#333333",
+                                                                       "edited":  false
+                                                                   },
+                                         "widget-textColor":  {
+                                                                  "default":  "#eeeeee",
+                                                                  "value":  "#eeeeee",
+                                                                  "edited":  false
+                                                              },
+                                         "widget-backgroundColor":  {
+                                                                        "default":  "#097479",
+                                                                        "value":  "#097479",
+                                                                        "edited":  false
+                                                                    },
+                                         "widget-borderColor":  {
+                                                                    "default":  "#333333",
+                                                                    "value":  "#333333",
+                                                                    "edited":  false
+                                                                },
+                                         "base-font":  {
+                                                           "value":  "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                                                       }
+                                     },
+                      "angularTheme":  {
+                                           "primary":  "indigo",
+                                           "accents":  "blue",
+                                           "warn":  "red",
+                                           "background":  "grey",
+                                           "palette":  "dark"
+                                       }
+                  },
+        "site":  {
+                     "name":  "Vehicle Tracker",
+                     "hideToolbar":  "false",
+                     "allowSwipe":  "false",
+                     "lockMenu":  "false",
+                     "allowTempTheme":  "true",
+                     "dateFormat":  "DD/MM/YYYY",
+                     "sizes":  {
+                                   "sx":  48,
+                                   "sy":  48,
+                                   "gx":  6,
+                                   "gy":  6,
+                                   "cx":  6,
+                                   "cy":  6,
+                                   "px":  0,
+                                   "py":  0
+                               }
+                 }
+    },
+    {
+        "id":  "ui_tab_vehicle_tracker",
+        "type":  "ui_tab",
+        "name":  "Vehicle Tracker",
+        "icon":  "directions_car",
+        "order":  1,
+        "disabled":  false,
+        "hidden":  false
+    },
+    {
+        "id":  "ui_group_main",
+        "type":  "ui_group",
+        "name":  "Live Telemetry",
+        "tab":  "ui_tab_vehicle_tracker",
+        "order":  1,
+        "disp":  true,
+        "width":  "6",
+        "collapse":  false
+    },
+    {
+        "id":  "mqtt_in_location",
+        "type":  "mqtt in",
+        "z":  "tab_vehicle_tracker",
+        "name":  "MQTT IN - Location",
+        "topic":  "vehicle/MH01/location",
+        "qos":  "0",
+        "datatype":  "json",
+        "broker":  "broker_hivemq",
+        "nl":  false,
+        "rap":  true,
+        "rh":  0,
+        "x":  150,
+        "y":  140,
+        "wires":  [
+                      [
+                          "fn_parse_location",
+                          "fn_geofence_check",
+                          "fn_forced_ignition",
+                          "fn_prepare_firebase_save"
+                      ]
+                  ]
+    },
+    {
+        "id":  "mqtt_in_status",
+        "type":  "mqtt in",
+        "z":  "tab_vehicle_tracker",
+        "name":  "MQTT IN - Status",
+        "topic":  "vehicle/MH01/status",
+        "qos":  "0",
+        "datatype":  "utf8",
+        "broker":  "broker_hivemq",
+        "nl":  false,
+        "rap":  true,
+        "rh":  0,
+        "x":  150,
+        "y":  300,
+        "wires":  [
+                      [
+                          "fn_format_status",
+                          "fn_format_alert_msg"
+                      ]
+                  ]
+    },
+    {
+        "id":  "mqtt_in_alert",
+        "type":  "mqtt in",
+        "z":  "tab_vehicle_tracker",
+        "name":  "MQTT IN - Alert",
+        "topic":  "vehicle/MH01/alert",
+        "qos":  "0",
+        "datatype":  "json",
+        "broker":  "broker_hivemq",
+        "nl":  false,
+        "rap":  true,
+        "rh":  0,
+        "x":  150,
+        "y":  380,
+        "wires":  [
+                      [
+                          "fn_format_alert_msg"
+                      ]
+                  ]
+    },
+    {
+        "id":  "mqtt_out_alert",
+        "type":  "mqtt out",
+        "z":  "tab_vehicle_tracker",
+        "name":  "MQTT OUT - Alert",
+        "topic":  "vehicle/MH01/alert",
+        "qos":  "0",
+        "retain":  "false",
+        "respTopic":  "",
+        "contentType":  "",
+        "userProps":  "",
+        "correl":  "",
+        "expiry":  "",
+        "broker":  "broker_hivemq",
+        "x":  690,
+        "y":  480,
+        "wires":  [
+
+                  ]
+    },
+    {
+        "id":  "inject_test_gps",
+        "type":  "inject",
+        "z":  "tab_vehicle_tracker",
+        "name":  "Test Fake GPS (Home - Engine ON)",
+        "props":  [
+                      {
+                          "p":  "payload"
+                      }
+                  ],
+        "repeat":  "",
+        "crontab":  "",
+        "once":  false,
+        "onceDelay":  0.1,
+        "topic":  "vehicle/MH01/location",
+        "payload":  "{\"lat\":19.0760,\"lng\":72.8777,\"speed\":45,\"engine_status\":\"ON\",\"gps_valid\":true,\"satellites\":8}",
+        "payloadType":  "json",
+        "x":  180,
+        "y":  60,
+        "wires":  [
+                      [
+                          "fn_parse_location",
+                          "fn_geofence_check",
+                          "fn_forced_ignition",
+                          "fn_prepare_firebase_save"
+                      ]
+                  ]
+    },
+    {
+        "id":  "inject_test_theft",
+        "type":  "inject",
+        "z":  "tab_vehicle_tracker",
+        "name":  "Test Theft Alert",
+        "props":  [
+                      {
+                          "p":  "payload"
+                      },
+                      {
+                          "p":  "topic",
+                          "vt":  "str"
+                      }
+                  ],
+        "repeat":  "",
+        "crontab":  "",
+        "once":  false,
+        "onceDelay":  0.1,
+        "topic":  "vehicle/MH01/alert",
+        "payload":  "{\"alert\":\"theft\",\"engine\":\"FORCED\"}",
+        "payloadType":  "json",
+        "x":  150,
+        "y":  440,
+        "wires":  [
+                      [
+                          "fn_format_alert_msg"
+                      ]
+                  ]
+    },
+    {
+        "id":  "inject_test_geofence",
+        "type":  "inject",
+        "z":  "tab_vehicle_tracker",
+        "name":  "Test Geofence Alert",
+        "props":  [
+                      {
+                          "p":  "payload"
+                      },
+                      {
+                          "p":  "topic",
+                          "vt":  "str"
+                      }
+                  ],
+        "repeat":  "",
+        "crontab":  "",
+        "once":  false,
+        "onceDelay":  0.1,
+        "topic":  "vehicle/MH01/location",
+        "payload":  "{\"lat\":19.20,\"lng\":73.00,\"speed\":25,\"engine_status\":\"OFF\",\"gps_valid\":true}",
+        "payloadType":  "json",
+        "x":  160,
+        "y":  220,
+        "wires":  [
+                      [
+                          "fn_parse_location",
+                          "fn_geofence_check"
+                      ]
+                  ]
+    },
+    {
+        "id":  "fn_parse_location",
+        "type":  "function",
+        "z":  "tab_vehicle_tracker",
+        "name":  "Parse Location",
+        "func":  "const data = msg.payload || {};\nconst lat = data.lat;\nconst lng = (data.lng !== undefined) ? data.lng : data.lon;\nconst speed = (data.speed !== undefined \u0026\u0026 data.speed !== null) ? Number(data.speed) : 0;\nconst engineStatus = (data.engine_status || \u0027ON\u0027).toUpperCase();\nconst gpsValid = (data.gps_valid !== undefined) ? data.gps_valid : (lat !== null \u0026\u0026 lng !== null);\n\n// Save latest valid location \u0026 speed in flow context for alerts\nif (gpsValid \u0026\u0026 lat !== null \u0026\u0026 lng !== null \u0026\u0026 lat !== undefined \u0026\u0026 lng !== undefined) {\n    flow.set(\u0027last_location\u0027, { lat: Number(lat), lng: Number(lng), speed: speed });\n}\n\n// Output 1: Speed Gauge (0-120 km/h)\nconst speedMsg = { payload: Number(speed.toFixed(1)) };\n\n// Output 2: Latitude Text\nconst latMsg = { payload: (gpsValid \u0026\u0026 lat !== null \u0026\u0026 lat !== undefined) ? Number(lat).toFixed(6) : \u0027No GPS Fix\u0027 };\n\n// Output 3: Longitude Text\nconst lonMsg = { payload: (gpsValid \u0026\u0026 lng !== null \u0026\u0026 lng !== undefined) ? Number(lng).toFixed(6) : \u0027No GPS Fix\u0027 };\n\n// Output 4: Engine Status Text\nconst engineMsg = {\n    payload: engineStatus === \u0027OFF\u0027\n        ? \u0027\u003cspan style=\"color:#f44336;font-weight:bold;\"\u003eOFF (LOCKED)\u003c/span\u003e\u0027\n        : \u0027\u003cspan style=\"color:#4caf50;font-weight:bold;\"\u003eON (UNLOCKED)\u003c/span\u003e\u0027\n};\n\n// Output 5: Worldmap Marker (lat/lon for http://localhost:1880/worldmap)\nlet mapMsg = null;\nif (gpsValid \u0026\u0026 lat !== null \u0026\u0026 lng !== null \u0026\u0026 lat !== undefined \u0026\u0026 lng !== undefined) {\n    mapMsg = {\n        payload: {\n            name: \u0027Vehicle MH01\u0027,\n            lat: Number(lat),\n            lon: Number(lng),\n            icon: \u0027car\u0027,\n            iconColor: engineStatus === \u0027OFF\u0027 ? \u0027red\u0027 : \u0027green\u0027,\n            speed: speed.toFixed(1) + \u0027 km/h\u0027,\n            engine: engineStatus\n        }\n    };\n}\n\nreturn [speedMsg, latMsg, lonMsg, engineMsg, mapMsg];",
+        "outputs":  5,
+        "noerr":  0,
+        "initialize":  "",
+        "finalize":  "",
+        "libs":  [
+
+                 ],
+        "x":  420,
+        "y":  140,
+        "wires":  [
+                      [
+                          "ui_gauge_speed_clean"
+                      ],
+                      [
+                          "ui_text_lat_clean"
+                      ],
+                      [
+                          "ui_text_lon_clean"
+                      ],
+                      [
+                          "ui_text_engine_clean"
+                      ],
+                      [
+                          "56dab91dab686fad"
+                      ]
+                  ]
+    },
+    {
+        "id":  "ui_gauge_speed_clean",
+        "type":  "ui_gauge",
+        "z":  "tab_vehicle_tracker",
+        "name":  "Speed",
+        "group":  "ui_group_main",
+        "order":  1,
+        "width":  6,
+        "height":  4,
+        "gtype":  "gage",
+        "title":  "Speed",
+        "label":  "km/h",
+        "format":  "{{value}}",
+        "min":  0,
+        "max":  120,
+        "colors":  [
+                       "#00b500",
+                       "#e6e600",
+                       "#ca3838"
+                   ],
+        "seg1":  50,
+        "seg2":  85,
+        "x":  670,
+        "y":  80,
+        "wires":  [
+
+                  ]
+    },
+    {
+        "id":  "ui_text_lat_clean",
+        "type":  "ui_text",
+        "z":  "tab_vehicle_tracker",
+        "group":  "ui_group_main",
+        "order":  2,
+        "width":  6,
+        "height":  1,
+        "name":  "Latitude",
+        "label":  "Latitude",
+        "format":  "{{msg.payload}}",
+        "layout":  "row-spread",
+        "x":  680,
+        "y":  130,
+        "wires":  [
+
+                  ]
+    },
+    {
+        "id":  "ui_text_lon_clean",
+        "type":  "ui_text",
+        "z":  "tab_vehicle_tracker",
+        "group":  "ui_group_main",
+        "order":  3,
+        "width":  6,
+        "height":  1,
+        "name":  "Longitude",
+        "label":  "Longitude",
+        "format":  "{{msg.payload}}",
+        "layout":  "row-spread",
+        "x":  680,
+        "y":  180,
+        "wires":  [
+
+                  ]
+    },
+    {
+        "id":  "ui_text_engine_clean",
+        "type":  "ui_text",
+        "z":  "tab_vehicle_tracker",
+        "group":  "ui_group_main",
+        "order":  4,
+        "width":  6,
+        "height":  1,
+        "name":  "Engine",
+        "label":  "Engine",
+        "format":  "{{msg.payload}}",
+        "layout":  "row-spread",
+        "x":  680,
+        "y":  230,
+        "wires":  [
+
+                  ]
+    },
+    {
+        "id":  "56dab91dab686fad",
+        "type":  "worldmap",
+        "z":  "tab_vehicle_tracker",
+        "name":  "Vehicle MH01 Worldmap",
+        "lat":  "19.0760",
+        "lon":  "72.8777",
+        "zoom":  "13",
+        "layer":  "OSMG",
+        "cluster":  "",
+        "maxage":  "",
+        "usermenu":  "show",
+        "layers":  "show",
+        "panit":  "true",
+        "panlock":  "false",
+        "zoomlock":  "false",
+        "hiderightclick":  "false",
+        "coords":  "deg",
+        "showgrid":  "false",
+        "showruler":  "false",
+        "allowFileDrop":  "false",
+        "path":  "/worldmap",
+        "overlist":  "DR,CO,RA,DN,HM",
+        "maplist":  "OSMG,OSMC,EsriC,EsriS,EsriT,EsriDG,UKOS",
+        "mapname":  "",
+        "mapurl":  "",
+        "mapopt":  "",
+        "mapwms":  false,
+        "x":  710,
+        "y":  280,
+        "wires":  [
+
+                  ]
+    },
+    {
+        "id":  "fn_format_status",
+        "type":  "function",
+        "z":  "tab_vehicle_tracker",
+        "name":  "Format Engine Status",
+        "func":  "const status = String(msg.payload || \u0027\u0027).trim().toUpperCase();\nif (status === \u0027ON\u0027) {\n    return { payload: \u0027\u003cspan style=\"color:#4caf50;font-weight:bold;\"\u003eON (UNLOCKED)\u003c/span\u003e\u0027 };\n} else if (status === \u0027OFF\u0027) {\n    return { payload: \u0027\u003cspan style=\"color:#f44336;font-weight:bold;\"\u003eOFF (LOCKED)\u003c/span\u003e\u0027 };\n} else if (status === \u0027LOCK_REJECTED_HIGH_SPEED\u0027) {\n    return { payload: \u0027\u003cspan style=\"color:#ff9800;font-weight:bold;\"\u003eLOCK REJECTED (\u003e 5 km/h)\u003c/span\u003e\u0027 };\n}\nreturn { payload: status };",
+        "outputs":  1,
+        "noerr":  0,
+        "initialize":  "",
+        "finalize":  "",
+        "libs":  [
+
+                 ],
+        "x":  420,
+        "y":  300,
+        "wires":  [
+                      [
+                          "ui_text_engine_clean"
+                      ]
+                  ]
+    },
+    {
+        "id":  "fn_geofence_check",
+        "type":  "function",
+        "z":  "tab_vehicle_tracker",
+        "name":  "Geofence Check",
+        "func":  "const HOME_LAT = 19.0760;\nconst HOME_LNG = 72.8777;\nconst GEOFENCE_RADIUS = Number(flow.get(\u0027geofence_radius\u0027)) || 500;\n\nfunction getDistance(lat1, lon1, lat2, lon2) {\n    const R = 6371000;\n    const toRad = (deg) =\u003e deg * (Math.PI / 180);\n    const dLat = toRad(lat2 - lat1);\n    const dLon = toRad(lon2 - lon1);\n    const a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +\n              Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) *\n              Math.sin(dLon / 2) * Math.sin(dLon / 2);\n    return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));\n}\n\nconst data = msg.payload || {};\nconst lat = data.lat;\nconst lng = (data.lng !== undefined) ? data.lng : data.lon;\nconst engineStatus = (data.engine_status || \u0027ON\u0027).toUpperCase();\nconst gpsValid = (data.gps_valid !== undefined) ? data.gps_valid : (lat !== null \u0026\u0026 lng !== null);\n\nif (!gpsValid || lat === null || lng === null || lat === undefined || lng === undefined) {\n    return null;\n}\n\nconst distance = Math.round(getDistance(HOME_LAT, HOME_LNG, Number(lat), Number(lng)));\nif (distance \u003e GEOFENCE_RADIUS \u0026\u0026 engineStatus === \u0027OFF\u0027) {\n    return { payload: { alert: \u0027GEOFENCE_BREACH\u0027, distance: distance, lat: Number(lat), lng: Number(lng) } };\n}\nreturn null;",
+        "outputs":  1,
+        "noerr":  0,
+        "initialize":  "",
+        "finalize":  "",
+        "libs":  [
+
+                 ],
+        "x":  420,
+        "y":  460,
+        "wires":  [
+                      [
+                          "mqtt_out_alert"
+                      ]
+                  ]
+    },
+    {
+        "id":  "fn_forced_ignition",
+        "type":  "function",
+        "z":  "tab_vehicle_tracker",
+        "name":  "Forced Ignition Check",
+        "func":  "const data = msg.payload || {};\nconst engineStatus = (data.engine_status || \u0027ON\u0027).toUpperCase();\nconst speed = (data.speed !== undefined \u0026\u0026 data.speed !== null) ? Number(data.speed) : 0;\nconst gpsValid = (data.gps_valid !== undefined) ? data.gps_valid : true;\nif (!gpsValid) return null;\n\nlet count = context.get(\u0027forcedCount\u0027) || 0;\nlet prevSpeed = context.get(\u0027prevSpeed\u0027) || 0;\n\nif (engineStatus === \u0027OFF\u0027 \u0026\u0026 speed \u003e 5) {\n    count = (count === 0 || speed \u003e prevSpeed) ? count + 1 : 1;\n    context.set(\u0027forcedCount\u0027, count);\n    context.set(\u0027prevSpeed\u0027, speed);\n    if (count \u003e= 3) {\n        context.set(\u0027forcedCount\u0027, 0);\n        context.set(\u0027prevSpeed\u0027, 0);\n        return { payload: { alert: \u0027FORCED_IGNITION_ATTEMPT\u0027, speed: Number(speed.toFixed(1)), consecutive_messages: 3 } };\n    }\n} else {\n    context.set(\u0027forcedCount\u0027, 0);\n    context.set(\u0027prevSpeed\u0027, 0);\n}\nreturn null;",
+        "outputs":  1,
+        "noerr":  0,
+        "initialize":  "",
+        "finalize":  "",
+        "libs":  [
+
+                 ],
+        "x":  430,
+        "y":  520,
+        "wires":  [
+                      [
+                          "mqtt_out_alert"
+                      ]
+                  ]
+    },
+    {
+        "id":  "fn_prepare_firebase_save",
+        "type":  "function",
+        "z":  "tab_vehicle_tracker",
+        "name":  "Prepare Firebase Save",
+        "func":  "const FIREBASE_BASE_URL = \u0027https://vehicle-tracker-mh01-default-rtdb.firebaseio.com\u0027;\nconst data = msg.payload || {};\nconst lat = data.lat;\nconst lng = (data.lng !== undefined) ? data.lng : data.lon;\nconst gpsValid = (data.gps_valid !== undefined) ? data.gps_valid : (lat !== null \u0026\u0026 lng !== null);\n\nif (!gpsValid || lat === null || lng === null || lat === undefined || lng === undefined) {\n    return null;\n}\n\nconst timestamp = Math.floor(Date.now() / 1000);\nmsg.method = \u0027PUT\u0027;\nmsg.url = FIREBASE_BASE_URL + \u0027/history/MH01/\u0027 + timestamp + \u0027.json\u0027;\nmsg.payload = {\n    lat: Number(lat),\n    lng: Number(lng),\n    speed: (data.speed !== undefined \u0026\u0026 data.speed !== null) ? Number(data.speed) : 0,\n    engine_status: (data.engine_status || \u0027ON\u0027).toUpperCase(),\n    timestamp: timestamp\n};\nreturn msg;",
+        "outputs":  1,
+        "noerr":  0,
+        "initialize":  "",
+        "finalize":  "",
+        "libs":  [
+
+                 ],
+        "x":  430,
+        "y":  580,
+        "wires":  [
+                      [
+                          "http_firebase_save"
+                      ]
+                  ]
+    },
+    {
+        "id":  "http_firebase_save",
+        "type":  "http request",
+        "z":  "tab_vehicle_tracker",
+        "name":  "Firebase Save (PUT)",
+        "method":  "use",
+        "ret":  "obj",
+        "paytoqs":  "ignore",
+        "url":  "",
+        "tls":  "",
+        "persist":  false,
+        "proxy":  "",
+        "insecureHTTPParser":  false,
+        "authType":  "",
+        "senderr":  false,
+        "x":  690,
+        "y":  580,
+        "wires":  [
+                      [
+
+                      ]
+                  ]
+    },
+    {
+        "id":  "fn_format_alert_msg",
+        "type":  "function",
+        "z":  "tab_vehicle_tracker",
+        "name":  "Format Alert Message",
+        "func":  "const CHAT_ID = \u0027YOUR_CHAT_ID\u0027;\nconst COOLDOWN_MS = 120000;\nconst lastLoc = flow.get(\u0027last_location\u0027) || { lat: 19.0760, lng: 72.8777, speed: 0 };\nconst nowStr = new Date().toLocaleString();\n\nlet alertType = null;\nlet messageText = \u0027\u0027;\nlet sendEmailBackup = false;\nlet engineStatusMsg = null;\n\nif (typeof msg.payload === \u0027object\u0027 \u0026\u0026 msg.payload !== null) {\n    const data = msg.payload;\n    const alertKey = String(data.alert || \u0027\u0027).toUpperCase();\n    const lat = (data.lat !== undefined \u0026\u0026 data.lat !== null) ? data.lat : lastLoc.lat;\n    const lng = (data.lng !== undefined \u0026\u0026 data.lng !== null) ? data.lng : lastLoc.lng;\n    const speed = (data.speed !== undefined \u0026\u0026 data.speed !== null) ? Number(data.speed).toFixed(1) : Number(lastLoc.speed).toFixed(1);\n\n    if (alertKey === \u0027THEFT_DETECTED\u0027 || alertKey === \u0027THEFT\u0027) {\n        alertType = \u0027THEFT_DETECTED\u0027;\n        const engineNote = data.engine ? (\u0027\\nEngine: \u0027 + data.engine) : \u0027\u0027;\n        messageText = \u0027🚨 THEFT DETECTED!\\nVehicle: MH01\u0027 + engineNote + \u0027\\nSpeed: \u0027 + speed + \u0027 km/h\\nLocation: https://www.google.com/maps?q=\u0027 + lat + \u0027,\u0027 + lng + \u0027\\nTime: \u0027 + nowStr + \u0027\\nAction: Check Dashboard Immediately\u0027;\n        sendEmailBackup = true;\n        engineStatusMsg = { payload: \u0027\u003cspan style=\"color:#f44336;font-weight:bold;\"\u003eOFF (LOCKED)\u003c/span\u003e\u0027 };\n    } else if (alertKey === \u0027GEOFENCE_BREACH\u0027) {\n        alertType = \u0027GEOFENCE_BREACH\u0027;\n        const dist = (data.distance !== undefined) ? data.distance : \u0027N/A\u0027;\n        messageText = \u0027⚠️ GEOFENCE BREACH!\\nVehicle MH01 left Safe Zone\\nDistance from Home: \u0027 + dist + \u0027m\\nLocation: https://www.google.com/maps?q=\u0027 + lat + \u0027,\u0027 + lng;\n        sendEmailBackup = true;\n        engineStatusMsg = { payload: \u0027\u003cspan style=\"color:#f44336;font-weight:bold;\"\u003eOFF (LOCKED)\u003c/span\u003e\u0027 };\n    }\n} else {\n    const status = String(msg.payload || \u0027\u0027).trim().toUpperCase();\n    if (status === \u0027LOCK_REJECTED_HIGH_SPEED\u0027) {\n        alertType = \u0027LOCK_REJECTED_HIGH_SPEED\u0027;\n        const speed = Number(lastLoc.speed || 0).toFixed(1);\n        messageText = \u0027⚠️ LOCK REJECTED\\nVehicle moving at \u0027 + speed + \u0027 km/h. Cannot lock while moving for safety.\u0027;\n        sendEmailBackup = false;\n    }\n}\n\nif (!alertType) return [null, null, null];\n\nconst lastTimes = flow.get(\u0027last_alert_times\u0027) || {};\nconst nowMs = Date.now();\nif (lastTimes[alertType] \u0026\u0026 (nowMs - lastTimes[alertType] \u003c COOLDOWN_MS)) {\n    // Still update Dashboard Engine status even during Telegram/Email anti-spam cooldown\n    return [null, null, engineStatusMsg];\n}\nlastTimes[alertType] = nowMs;\nflow.set(\u0027last_alert_times\u0027, lastTimes);\nflow.set(\u0027last_telegram_fallback\u0027, { alertType: alertType, text: messageText });\n\nconst telegramMsg = { topic: alertType, payload: { chatId: CHAT_ID, type: \u0027message\u0027, content: messageText } };\nconst emailMsg = sendEmailBackup ? { topic: \u0027Vehicle MH01 Alert - \u0027 + alertType, payload: messageText } : null;\nreturn [telegramMsg, emailMsg, engineStatusMsg];",
+        "outputs":  3,
+        "noerr":  0,
+        "initialize":  "",
+        "finalize":  "",
+        "libs":  [
+
+                 ],
+        "x":  430,
+        "y":  380,
+        "wires":  [
+                      [
+                          "delay_alert_throttle"
+                      ],
+                      [
+                          "email_backup_alert"
+                      ],
+                      [
+                          "ui_text_engine_clean"
+                      ]
+                  ]
+    },
+    {
+        "id":  "delay_alert_throttle",
+        "type":  "delay",
+        "z":  "tab_vehicle_tracker",
+        "name":  "Anti-Spam (1 msg / 2 min)",
+        "pauseType":  "rate",
+        "timeout":  "5",
+        "timeoutUnits":  "seconds",
+        "rate":  "1",
+        "nbRateUnits":  "2",
+        "rateUnits":  "minute",
+        "randomFirst":  "1",
+        "randomLast":  "5",
+        "randomUnits":  "seconds",
+        "drop":  true,
+        "allowrate":  false,
+        "outputs":  1,
+        "x":  710,
+        "y":  360,
+        "wires":  [
+                      [
+                          "telegram_sender"
+                      ]
+                  ]
+    },
+    {
+        "id":  "telegram_sender",
+        "type":  "telegram sender",
+        "z":  "tab_vehicle_tracker",
+        "name":  "Telegram Alert Sender",
+        "bot":  "telegram_bot_config",
+        "haserroroutput":  false,
+        "outputs":  1,
+        "x":  980,
+        "y":  360,
+        "wires":  [
+                      [
+
+                      ]
+                  ]
+    },
+    {
+        "id":  "email_backup_alert",
+        "type":  "e-mail",
+        "z":  "tab_vehicle_tracker",
+        "server":  "smtp.gmail.com",
+        "port":  "465",
+        "authtype":  "BASIC",
+        "saslformat":  true,
+        "token":  "oauth2Response.access_token",
+        "secure":  true,
+        "tls":  true,
+        "name":  "owner@example.com",
+        "dname":  "Email Backup Alert",
+        "x":  970,
+        "y":  420,
+        "wires":  [
+
+                  ]
+    }
+]
