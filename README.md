@@ -125,10 +125,13 @@ npm install node-red-dashboard node-red-contrib-web-worldmap node-red-contrib-te
 ### 3. Live Vehicle Map — Mumbai (`19.076, 72.8777`)
 ![Map Mumbai](docs/screenshots/map-mumbai.png)
 
-### 4. Node-RED Flow Architecture
+### 4. Live Vehicle Map — Marker Popup Telemetry
+![Map Mumbai Popup](docs/screenshots/map-mumbai-popup.png)
+
+### 5. Node-RED Flow Architecture
 ![Node-RED Flow](docs/screenshots/node-red-flow.png)
 
-### 5. Debug / Theft Alert Output
+### 6. Debug / Theft Alert Output
 ![Debug Theft Alert](docs/screenshots/debug-theft-alert.png)
 
 ---
